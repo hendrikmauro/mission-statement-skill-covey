@@ -24,7 +24,7 @@ This skill walks you through a structured, multi-phase process to create a perso
 
 ## How to Use
 
-This is an [OpenClaw](https://github.com/openclaw/openclaw) agent skill. Place the `mission-statement-public/` directory in your OpenClaw workspace's `skills/` folder.
+This is an agentic workflow skill designed for [OpenClaw](https://github.com/openclaw/openclaw) but compatible with any AI agent framework that supports SKILL.md-style instruction files. Place the `mission-statement-public/` directory in your agent's skills folder.
 
 Trigger it by saying:
 - "mission statement"
