@@ -1,0 +1,12 @@
+# Personal Mission Statement — DO NOT COMMIT
+# These are private reflections, not part of the skill
+
+funeral-exercise.md
+roles-inventory.md
+values-principles.md
+draft-v*.md
+implementation-intentions.md
+final.md
+
+# Output directory (if created inside the skill folder)
+mission-statement/
