@@ -1,5 +1,5 @@
 ---
-name: "mission-statement-public"
+name: "mission-statement-skill-covey"
 description: "Guided personal mission statement creation based on Covey 7 Habits. Public open-source version. Triggers: mission statement, personal mission, Lebensmission."
 ---
 
